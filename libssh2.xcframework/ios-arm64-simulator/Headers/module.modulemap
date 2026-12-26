@@ -1,0 +1,4 @@
+module libssh2 {
+    umbrella header "ssh2.h"
+    export *
+}
